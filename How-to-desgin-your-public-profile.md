@@ -14,3 +14,4 @@ Welcome to the monkeyDyang wiki!
 - [Skill Icons](https://github.com/tandpfun/skill-icons)
 - [Terminal Style](https://github.com/yogeshwaran01/github-stats-terminal-style)
 - [Codewars readme stats](https://github.com/DiniFarb/codewars_readme_stats)
+- [3D readme stats](https://github.com/yoshi389111/github-profile-3d-contrib)
