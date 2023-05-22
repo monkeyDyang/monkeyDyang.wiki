@@ -5,6 +5,7 @@ Welcome to the monkeyDyang wiki!
 - [GitHub Readme Stats](https://github.com/anuraghazra/github-readme-stats)
 - [GitHub Readme Streak Stats](https://streak-stats.demolab.com/demo/)
 - [Markdown Emoji](https://emojipedia.org/)
+- [Visitor Dadge](https://visitorbadge.io/)
 
 # Other
 - [waka-reademe-stats](https://github.com/anmol098/waka-readme-stats)
